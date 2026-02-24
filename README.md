@@ -6,6 +6,8 @@ Logic Flow Mapper is a small React + TypeScript application for building nested 
 
 Live demo on Netlify: https://699da14f021b99441259a79b--shiny-quokka-c45ce1.netlify.app/
 
+GitHub repository: https://github.com/pateljignesh293/reacttest
+
 ## Tech Stack
 
 - React 18 + TypeScript
