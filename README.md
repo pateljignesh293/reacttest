@@ -103,4 +103,3 @@ For this assessment, the **Simulate Logic** button:
 - Logs the current `LogicGraph` to the browser console as a placeholder for an execution engine.
 
 This keeps the focus on correctness of the recursive UI and validation rather than full evaluation semantics.
-
