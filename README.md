@@ -2,6 +2,10 @@
 
 Logic Flow Mapper is a small React + TypeScript application for building nested if-then logic trees, linking nodes, and detecting invalid logic loops in real time using DFS-based graph traversal.
 
+## Demo
+
+Live demo on Netlify: https://699da14f021b99441259a79b--shiny-quokka-c45ce1.netlify.app/
+
 ## Tech Stack
 
 - React 18 + TypeScript
